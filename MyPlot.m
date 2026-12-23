@@ -1,10 +1,10 @@
-% User C: Exponential function
-x = linspace(-2, 2, 400);
-y = exp(x);
+% For User A part Base-10 logarithm
+x = linspace(0.1, 10, 400);
+y = log10(x);
 
-figure('Name', 'Exponential Plot', 'Color', 'w');
-plot(x, y, '-d', 'Color', [0.13 0.55 0.13], 'MarkerIndices', 1:30:length(x), 'LineWidth', 2);
+figure('Name', 'Logarithm Plot', 'Color', 'w');
+plot(x, y, '-^', 'Color', [0.49 0.18 0.56], 'MarkerIndices', 1:30:length(x), 'LineWidth', 2);
 xlabel('x');
-ylabel('y = exp(x)');
-title('Exponential Function (User C)');
+ylabel('y = log10(x)');
+title('Logarithm Function (User A)');
 grid on;
