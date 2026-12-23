@@ -1,11 +1,13 @@
-% Polynomial function
-n = 3;
-x = linspace(-2, 2, 400);
-y = x.^n;
+% Inverse function (split around x = 0 to avoid asymptote spike)
+x_neg = linspace(-5, -0.1, 200);
+x_pos = linspace(0.1, 5, 200);
 
-figure('Name', 'Polynomial Plot', 'Color', 'w');
-plot(x, y, '-s', 'Color', [0.85 0.33 0.10], 'MarkerIndices', 1:30:length(x), 'LineWidth', 2);
+figure('Name', 'Inverse Plot', 'Color', 'w');
+plot(x_neg, 1./x_neg, '-v', 'Color', [0.93 0.69 0.13], 'MarkerIndices', 1:25:length(x_neg), 'LineWidth', 2);
+hold on;
+plot(x_pos, 1./x_pos, '-v', 'Color', [0.93 0.69 0.13], 'MarkerIndices', 1:25:length(x_pos), 'LineWidth', 2);
+hold off;
 xlabel('x');
-ylabel(sprintf('y = x^%d', n));
-title(sprintf('Polynomial Function n = %d (User B)', n));
+ylabel('y = 1/x');
+title('Inverse Function (User C)');
 grid on;
