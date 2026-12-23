@@ -1,10 +1,9 @@
-% Cosine function
-x = linspace(-2*pi, 2*pi, 400);
-y = cos(x);
-
-figure('Name', 'Cosine Plot', 'Color', 'w');
-plot(x, y, '-*', 'Color', [0.64 0.08 0.18], 'MarkerIndices', 1:25:length(x), 'LineWidth', 2);
-xlabel('x (rad)');
-ylabel('y = cos(x)');
-title('Cosine Function (User A)');
+% MyPlot.m - exponential function (User C)
+x = linspace(-2, 2, 400);
+y = exp(x);
+figure;
+plot(x, y, 'r-', 'LineWidth', 2);
+xlabel('x');
+ylabel('y = exp(x)');
+title('Exponential function (User C)');
 grid on;
