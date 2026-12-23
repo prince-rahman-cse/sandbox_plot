@@ -1,11 +1,18 @@
-% MyPlot.m - inverse function (User C)
-x = linspace(-2, 2, 400);
-x(x == 0) = NaN;
-y = 1 ./ x;
-figure;
-plot(x, y, 'b-', 'LineWidth', 2);
+clc;
+clear;
+close all;
+
+% Logarithmic Function - User A
+x = linspace(0.01, 10, 500);
+y = log10(x);
+
+figure('Color', 'white');
+plot(x, y, 'm-', 'LineWidth', 2.5);
+
 xlabel('x');
-ylabel('y = 1/x');
-title('Inverse function (User C)');
+ylabel('log_{10}(x)');
+title('Logarithmic Function: y = log_{10}(x)');
+legend('y = log_{10}(x)', 'Location', 'best');
+
 grid on;
-ylim([-10 10]);
+box on;
