@@ -1,14 +1,10 @@
-% Sine function plot (User B- Mehedi Hasan)
-x = linspace(-2*pi, 2*pi, 400);
-y = sin(x);
+% User C: Exponential function
+x = linspace(-2, 2, 400);
+y = exp(x);
 
-figure('Name', 'Sine Plot', 'Color', 'w');
-plot(x, y, '-o', ...
-    'Color', [0.0 0.45 0.74], ...
-    'MarkerIndices', 1:25:length(x), ...
-    'LineWidth', 2);
-
-xlabel('x (radians)');
-ylabel('y = sin(x)');
-title('Plot of Sine Function');
+figure('Name', 'Exponential Plot', 'Color', 'w');
+plot(x, y, '-d', 'Color', [0.13 0.55 0.13], 'MarkerIndices', 1:30:length(x), 'LineWidth', 2);
+xlabel('x');
+ylabel('y = exp(x)');
+title('Exponential Function (User C)');
 grid on;
